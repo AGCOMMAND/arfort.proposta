@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ArFort - Proposta Comercial de Proteção Arquitetônica para Condensadoras. Caixa de proteção 100% em alumínio com kit fixação em aço inox 304, blindagem anticorrosão e vazão térmica ideal para projetos no Rio Grande do Norte.">
+    <title>ArFort | Proposta Comercial — Caixas em Alumínio para Condensadoras</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- AG Command Watermark -->
+    <div style="position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 0; opacity: 0.04; pointer-events: none; mix-blend-mode: screen;">
+        <img src="assets/ag_command.png" alt="AG Command Watermark" style="width: 60vw; max-width: 600px; height: auto;">
+    </div>
+
+    <!-- Large Background Watermark -->
+    <div class="watermark-bg"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="assets/logo_true_transparent.png" alt="ArFort Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Apresentação</a>
+                <a href="#beneficios" class="nav-link">Especificações</a>
+                <a href="#proposta" class="nav-link">A Proposta</a>
+                <a href="#configurador" class="nav-link">Especificador</a>
+                <a href="#portfolio" class="nav-link">Modelos</a>
+                <a href="#contato" class="nav-link">Contato Corporativo</a>
+                <a href="#contato" class="btn btn-primary btn-nav">Solicitar Proposta</a>
+            </nav>
+
+            <button class="btn-mobile-toggle" id="btn-mobile-toggle" aria-label="Abrir menu de navegação">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section reveal">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge"><span class="badge-dot"></span>Apresentação de Parceria B2B — Novo no Mercado
+                    Potiguar</span>
+                <h1>Caixa de <span class="text-gradient">Proteção e Estética</span> para Condensadoras de
+                    Ar-Condicionado</h1>
+                <p>Proposta comercial de fornecimento e parceria técnica para construtoras, escritórios de arquitetura e
+                    condomínios residenciais. Caixa fabricada <strong>100% em alumínio</strong> com <strong>kit de
+                        fixação em aço inoxidável 304</strong>, preservando o fluxo de ventilação necessário para o
+                    equipamento.</p>
+
+                <div class="hero-actions">
+                    <a href="#configurador" class="btn btn-primary btn-lg">
+                        <i data-lucide="sliders"></i>
+                        Simular Especificações
+                    </a>
+                    <a href="#contato" class="btn btn-secondary btn-lg">Solicitar Apresentação</a>
+                </div>
+
+                <div class="hero-specs-pills">
+                    <span class="spec-pill"><i data-lucide="layers"></i> Alumínio 100%</span>
+                    <span class="spec-pill"><i data-lucide="shield"></i> Aço Inox 304</span>
+                    <span class="spec-pill"><i data-lucide="wind"></i> Vazão Otimizada</span>
+                    <span class="spec-pill"><i data-lucide="palette"></i> Sob Medida</span>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">B2B</span>
+                        <span class="stat-label">Fornecimento em Lote</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">Inox 304</span>
+                        <span class="stat-label">Kit de Fixação</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">RN</span>
+                        <span class="stat-label">Mercado Potiguar</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="card-visual-main">
+                    <div class="card-glass-header">
+                        <span class="compare-title">Antes / Depois do Projeto</span>
+                        <div class="toggle-container">
+                            <span class="toggle-label text-muted" id="lbl-before">Sem Capa</span>
+                            <label class="switch">
+                                <input type="checkbox" id="compare-toggle" checked>
+                                <span class="slider-toggle"></span>
+                            </label>
+                            <span class="toggle-label text-primary" id="lbl-after">Com ArFort</span>
+                        </div>
+                    </div>
+
+                    <div class="card-glass-body">
+                        <!-- Before / After Visual -->
+                        <div class="compare-images">
+                            <!-- Before state -->
+                            <div class="img-before hidden" id="img-before-element">
+                                <div
+                                    style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; width: 100%;">
+                                    <img src="assets/antes.png" alt="Condensadora Exposta"
+                                        style="width: auto; max-width: 100%; max-height: 160px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); margin-bottom: 12px; object-fit: cover;">
+                                    <span class="graphic-label warning"
+                                        style="position: static; transform: none; display: inline-block;">Condensadora
+                                        Exposta</span>
+                                </div>
+                            </div>
+
+                            <!-- After state -->
+                            <div class="img-after" id="img-after-element">
+                                <div
+                                    style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; width: 100%;">
+                                    <img src="assets/box_white.png" alt="Caixa de Proteção ArFort" id="hero-box-img"
+                                        style="width: auto; max-width: 100%; max-height: 160px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); margin-bottom: 12px; object-fit: cover;">
+                                    <span class="graphic-label success"
+                                        style="position: static; transform: none; display: inline-block;">Fachada
+                                        Otimizada</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="compare-stats">
+                            <div class="comp-stat-row">
+                                <span class="stat-lbl">Estética da Fachada</span>
+                                <span class="stat-val" id="stat-estetica">Excelente</span>
+                            </div>
+                            <div class="comp-stat-row">
+                                <span class="stat-lbl">Proteção Física (Maresia)</span>
+                                <span class="stat-val" id="stat-protecao">Máxima</span>
+                            </div>
+                            <div class="comp-stat-row">
+                                <span class="stat-lbl">Conformidade Térmica</span>
+                                <span class="stat-val text-primary" id="stat-durabilidade">Homologada</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section (Especificações Técnicas) -->
+    <section id="beneficios" class="about-section reveal">
+        <div class="container">
+            <div class="grid-2">
+                <div class="about-visual">
+                    <div class="image-stack">
+                        <div class="image-box box-main">
+                            <div class="glow-bg"></div>
+                            <div class="image-placeholder main-img-cover">
+                                <div class="image-overlay"></div>
+                                <div class="placeholder-content">
+                                    <i data-lucide="shield-check"></i>
+                                    <span>Material Calibrado</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="image-box box-sub">
+                            <div class="image-placeholder sub-img-cover">
+                                <div class="image-overlay"></div>
+                                <div class="placeholder-content">
+                                    <i data-lucide="layers-3"></i>
+                                    <span>Projetos Corporativos</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-badge">Especificações Técnicas de Material</span>
+                    <h2>Alumínio de ponta. Fixação em <span class="text-gradient">Aço Inox 304</span>.</h2>
+                    <p class="lead-text">Uma proposta desenvolvida para solucionar o impacto visual negativo das
+                        unidades externas de climatização em novos edifícios e reformas gourmet no litoral potiguar.
+                        Construída para durar em ambientes agressivos de maresia.</p>
+
+                    <div class="about-features">
+                        <div class="feature-item reveal-child">
+                            <div class="feature-icon">
+                                <i data-lucide="layers-3"></i>
+                            </div>
+                            <div>
+                                <h3>Corpo 100% em Alumínio</h3>
+                                <p>Estrutura fabricada inteiramente em alumínio de alta resistência — leve, durável e
+                                    altamente resistente à corrosão e à maresia do litoral potiguar.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item reveal-child">
+                            <div class="feature-icon">
+                                <i data-lucide="anchor"></i>
+                            </div>
+                            <div>
+                                <h3>Kit de Fixação Inox 304</h3>
+                                <p>Todos os parafusos, suportes e elementos de fixação são em aço inoxidável grau 304,
+                                    inviolável à ferrugem mesmo em ambientes de alta salinidade.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item reveal-child">
+                            <div class="feature-icon">
+                                <i data-lucide="palette"></i>
+                            </div>
+                            <div>
+                                <h3>Acabamento e Cores Personalizadas</h3>
+                                <p>Pintura em pó eletrostática resistente a UV, disponível em qualquer cor RAL.
+                                    Integra-se à fachada, varanda ou área gourmet com elegância.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item reveal-child">
+                            <div class="feature-icon">
+                                <i data-lucide="wind"></i>
+                            </div>
+                            <div>
+                                <h3>Design Vazado — Ventilação Garantida</h3>
+                                <p>Abertura calculada para manter a circulação de ar adequada ao compressor, evitando
+                                    superaquecimento e preservando a eficiência do sistema.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Antes x Depois Concreto Section -->
+    <section class="portfolio-section reveal"
+        style="padding: 5rem 0; background: var(--bg-darker); border-top: 1px solid var(--border-glass);">
+        <div class="container">
+            <!-- Header cleanly centered -->
+            <div style="text-align: center; max-width: 800px; margin: 0 auto 4rem auto;">
+                <span class="section-badge"
+                    style="background: rgba(255, 77, 77, 0.1); color: #ff4d4d; border-color: rgba(255, 77, 77, 0.2); margin-bottom: 1rem; display: inline-block;">Risco
+                    de Acidentes e Prejuízos</span>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">O Perigo das <span
+                        style="background: linear-gradient(135deg, #ff4d4d 0%, #ff9900 100%); -webkit-background-clip: text; color: transparent; font-weight: 800;">Caixas
+                        de Concreto</span></h2>
+                <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.6;">Caixas de concreto antigas
+                    mancham as fachadas, acumulam umidade e sofrem rachaduras ao longo do tempo, podendo causar
+                    acidentes graves ou enormes prejuízos com quedas de detritos. Veja a transformação definitiva com as
+                    soluções em alumínio ArFort.</p>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem;">
+                <div class="glass-panel"
+                    style="flex: 1; min-width: 300px; max-width: 450px; padding: 1.5rem; border-top: 4px solid #ff4d4d; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                    <div
+                        style="width: 100%; height: 400px; overflow: hidden; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; background: #000;">
+                        <img src="assets/antes_depois_1.jpg" alt="Antes e Depois Fachada Escura"
+                            style="width: 100%; height: 100%; object-fit: contain;">
+                    </div>
+                    <div>
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Revitalização
+                            de Fachada (ArFort Preto)</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin: 0;">
+                            Substituição de caixas de concreto mofadas e rachadas por módulos de alumínio leves,
+                            modernos e 100% seguros.</p>
+                    </div>
+                </div>
+
+                <div class="glass-panel"
+                    style="flex: 1; min-width: 300px; max-width: 450px; padding: 1.5rem; border-top: 4px solid var(--primary); display: flex; flex-direction: column; align-items: center; text-align: center;">
+                    <div
+                        style="width: 100%; height: 400px; overflow: hidden; border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); margin-bottom: 1.5rem; display: flex; align-items: center; justify-content: center; background: #000;">
+                        <img src="assets/antes_depois_2.jpg" alt="Antes e Depois Fachada Clara"
+                            style="width: 100%; height: 100%; object-fit: contain;">
+                    </div>
+                    <div>
+                        <h4 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Revitalização
+                            de Fachada (ArFort Branco)</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5; margin: 0;">Eliminação
+                            imediata do risco de queda de blocos pesados, promovendo valorização estética e térmica para
+                            o condomínio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proposta Show (Apresentação Proposta) -->
+    <section id="proposta" class="services-section reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Apresentação da Proposta</span>
+                <h2>Caixa de <span class="text-gradient">Proteção</span> em Alumínio para Condensadoras</h2>
+                <p>Nossa proposta de parceria prevê o fornecimento de caixas de proteção 100% em alumínio, sob medida,
+                    para empreendimentos residenciais e comerciais — unindo engenharia de vazão e harmonia visual de
+                    alto padrão.</p>
+            </div>
+
+            <!-- Material Tech Bar -->
+            <div class="tech-bar reveal">
+                <div class="tech-bar-item">
+                    <i data-lucide="cpu"></i>
+                    <span>Alumínio</span>
+                    <small>Corpo Completo</small>
+                </div>
+                <div class="tech-bar-divider"></div>
+                <div class="tech-bar-item">
+                    <i data-lucide="shield-check"></i>
+                    <span>Aço Inox 304</span>
+                    <small>Kit de Fixação</small>
+                </div>
+                <div class="tech-bar-divider"></div>
+                <div class="tech-bar-item">
+                    <i data-lucide="droplets"></i>
+                    <span>Pintura UV</span>
+                    <small>Eletrostática</small>
+                </div>
+                <div class="tech-bar-divider"></div>
+                <div class="tech-bar-item">
+                    <i data-lucide="ruler"></i>
+                    <span>Sob Medida</span>
+                    <small>Qualquer Projeto</small>
+                </div>
+            </div>
+
+            <div class="services-grid">
+                <!-- Benefício 1 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="award" class="service-icon"></i>
+                    </div>
+                    <h3>Design Sofisticado</h3>
+                    <p>Estrutura em alumínio com acabamento limpo e moderno que atende aos padrões mais exigentes de
+                        acabamento arquitetônico.</p>
+                    <div class="card-glow-line"></div>
+                </div>
+
+                <!-- Benefício 2 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="layers-3" class="service-icon"></i>
+                    </div>
+                    <h3>Alumínio de Alta Resistência</h3>
+                    <p>Corpo fabricado 100% em alumínio — leve, estruturalmente resistente, anticorrosivo e com vida
+                        útil superior ao aço carbono.</p>
+                    <div class="card-glow-line"></div>
+                </div>
+
+                <!-- Benefício 3 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="shield" class="service-icon"></i>
+                    </div>
+                    <h3>Fixação em Aço Inox 304</h3>
+                    <p>Kit de fixação completo com parafusos e suportes em aço inoxidável 304 — resistente à corrosão
+                        mesmo em ambientes de alta salinidade.</p>
+                    <div class="card-glow-line"></div>
+                </div>
+
+                <!-- Benefício 4 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="wind" class="service-icon"></i>
+                    </div>
+                    <h3>Ventilação Otimizada</h3>
+                    <p>Design vazado com aberturas calculadas para manter 100% da circulação de ar necessária ao
+                        compressor, sem comprometer a estética.</p>
+                    <div class="card-glow-line"></div>
+                </div>
+
+                <!-- Benefício 5 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="drafting-compass" class="service-icon"></i>
+                    </div>
+                    <h3>Produção Sob Medida</h3>
+                    <p>Cada unidade é fabricada com base no modelo e nas dimensões exatas da condensadora, garantindo
+                        encaixe perfeito e instalação limpa.</p>
+                    <div class="card-glow-line"></div>
+                </div>
+
+                <!-- Benefício 6 -->
+                <div class="service-card">
+                    <div class="service-icon-wrapper">
+                        <i data-lucide="sun" class="service-icon"></i>
+                    </div>
+                    <h3>Resistência ao Litoral Potiguar</h3>
+                    <p>Alumínio anodizado com pintura em pó UV não amarela, não oxida e mantém sua aparência impecável
+                        mesmo exposta ao sol e à maresia do RN.</p>
+                    <div class="card-glow-line"></div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 50px;">
+                <p style="color: var(--text-secondary); margin-bottom: 20px;">Esta é uma apresentação preliminar de
+                    produto e parceria.</p>
+                <a href="#contato" class="btn btn-primary btn-lg">Solicitar Reunião de Apresentação Comercial</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Tipos de Caixas Section -->
+    <section id="tipos-caixas" class="portfolio-section reveal" style="padding-top: 4rem;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Estrutura e Qualidade</span>
+                <h2>Tipos de Caixas e <span class="text-gradient">Especificações Técnicas</span></h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 3rem; margin-bottom: 4rem;">
+                <div class="glass-panel" style="padding: 2rem; text-align: center;">
+                    <img src="assets/box1.png" alt="Modelo ArFort 1"
+                        style="width: 100%; height: auto; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--text-primary); font-size: 1.4rem;">Modelo ArFort 1</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">Acabamento Preto Fosco</p>
+                </div>
+                <div class="glass-panel" style="padding: 2rem; text-align: center;">
+                    <img src="assets/box2.png" alt="Modelo ArFort 2"
+                        style="width: 100%; height: auto; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--text-primary); font-size: 1.4rem;">Modelo ArFort 2</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">Acabamento Branco Premium</p>
+                </div>
+                <div class="glass-panel" style="padding: 2rem; text-align: center;">
+                    <img src="assets/box3.png" alt="Modelo ArFort 3"
+                        style="width: 100%; height: auto; border-radius: 8px; margin-bottom: 1.5rem;">
+                    <h3 style="color: var(--text-primary); font-size: 1.4rem;">Modelo ArFort 3</h3>
+                    <p style="color: var(--text-muted); margin-top: 0.5rem;">Acabamento Branco Aletado</p>
+                </div>
+            </div>
+
+            <div class="glass-panel" style="padding: 3rem;">
+                <h3 style="margin-bottom: 1.5rem; color: var(--primary); font-size: 1.6rem; font-weight: 600;">1.
+                    Material e Estrutura</h3>
+                <div style="color: var(--text-secondary); line-height: 1.8; font-size: 1.1rem;">
+                    <p style="margin-bottom: 1.5rem;"><strong style="color: var(--text-primary);">Liga de
+                            Alumínio:</strong> O ideal é utilizar ligas com alta resistência à corrosão, como a 5052
+                        (para as chapas dobradas) e 6060 ou 6063 (para os perfis estruturais e cantoneiras). Isso é
+                        especialmente importante se as peças forem instaladas em áreas litorâneas.</p>
+                    <p style="margin-bottom: 1.5rem;"><strong style="color: var(--text-primary);">Espessura da
+                            Chapa:</strong> Geralmente varia entre 1,0 mm e 2,0 mm. Chapas de 1,5 mm oferecem um
+                        excelente custo-benefício, garantindo rigidez contra impactos e vandalismo sem encarecer ou
+                        pesar demais a estrutura.</p>
+                    <p><strong style="color: var(--text-primary);">Fixadores:</strong> Todos os parafusos, rebites e
+                        dobradiças utilizados na montagem precisam ser obrigatoriamente de aço inox ou do próprio
+                        alumínio. Usar parafusos de aço carbono comum causará corrosão galvânica e enferrujará
+                        rapidamente os pontos de união.</p>
+                </div>
+            </div>
+
+            <div class="glass-panel" style="padding: 3rem; margin-top: 2rem; border-top: 4px solid var(--accent);">
+                <h3 style="margin-bottom: 1.5rem; color: var(--accent); font-size: 1.6rem; font-weight: 600;">2. Memória
+                    de Cálculo – Composição de Preço com BDI</h3>
+
+                <div class="grid-2" style="gap: 2rem; margin-bottom: 2rem;">
+                    <!-- Mão de Obra -->
+                    <div style="background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: 8px;">
+                        <h4
+                            style="color: var(--text-primary); margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                            Mão de Obra Direta</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.5;">
+                            Equipe: 3 auxiliares (R$ 1.620,00 cada). Encargos (fator 1,8). Produtividade: 130
+                            unidades/mês.</p>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span style="color: var(--text-secondary);">Custo Mensal (Equipe + Encargos)</span>
+                            <span style="color: #fff;">R$ 8.748,00</span>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.5rem;">
+                            <strong style="color: var(--primary);">Custo por Unidade (÷130)</strong>
+                            <strong style="color: #fff;">R$ 67,29</strong>
+                        </div>
+                    </div>
+
+                    <!-- Materiais -->
+                    <div style="background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: 8px;">
+                        <h4
+                            style="color: var(--text-primary); margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                            Custo de Materiais</h4>
+                        <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; line-height: 1.5;">
+                            Alumínio com pintura eletrostática, perfis estruturais, fixadores em inox e consumíveis.</p>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span style="color: var(--text-secondary);">Faixa Estimada</span>
+                            <span style="color: #fff;">R$ 150 a R$ 220</span>
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.5rem;">
+                            <strong style="color: var(--primary);">Valor Médio Adotado</strong>
+                            <strong style="color: #fff;">R$ 185,00</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Resumo e BDI -->
+                <div
+                    style="background: rgba(0, 230, 255, 0.05); padding: 2rem; border-radius: 8px; border: 1px solid rgba(0, 230, 255, 0.2); margin-bottom: 2rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1.5rem; font-size: 1.3rem;">Composição Final do
+                        Preço</h4>
+
+                    <div
+                        style="display: flex; justify-content: space-between; border-bottom: 1px dashed rgba(255,255,255,0.2); padding-bottom: 0.8rem; margin-bottom: 0.8rem;">
+                        <span style="color: var(--text-primary);">Custo Direto Total (Mão de obra + Materiais)</span>
+                        <span style="color: #fff; font-weight: 600;">R$ 252,29</span>
+                    </div>
+
+                    <div
+                        style="display: flex; justify-content: space-between; border-bottom: 1px dashed rgba(255,255,255,0.2); padding-bottom: 0.8rem; margin-bottom: 1.5rem;">
+                        <span style="color: var(--text-primary);">BDI - Benefícios e Despesas Indiretas (30%)</span>
+                        <span style="color: #fff; font-weight: 600;">R$ 75,69</span>
+                    </div>
+                    <p
+                        style="color: var(--text-muted); font-size: 0.85rem; margin-top: -1rem; margin-bottom: 1.5rem; font-style: italic;">
+                        (Cobre: Despesas administrativas, custos operacionais indiretos, tributos sobre faturamento,
+                        despesas financeiras e margem de lucro).</p>
+
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; background: rgba(0,0,0,0.3); padding: 1rem 1.5rem; border-radius: 8px; border-left: 4px solid var(--primary);">
+                        <span style="color: var(--text-primary); font-size: 1.2rem; font-weight: 600;">Preço Final de
+                            Venda (Estimado)</span>
+                        <span style="color: var(--primary); font-size: 1.8rem; font-weight: 700;">R$ 327,98</span>
+                    </div>
+                </div>
+
+                <div
+                    style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; border-left: 2px solid var(--text-muted); padding-left: 1rem;">
+                    <strong>Conclusão:</strong> O valor final estimado para fornecimento e fabricação de cada caixa de
+                    proteção em alumínio para ar-condicionado é de <strong>R$ 327,98 por unidade</strong>, podendo
+                    variar conforme dimensões, tipo de alumínio, acabamento e condições específicas de instalação da
+                    obra.
+                </div>
+            </div>
+
+            <div class="glass-panel" style="padding: 3rem; margin-top: 2rem; border-top: 4px solid var(--primary);">
+                <h3 style="margin-bottom: 1.5rem; color: var(--primary); font-size: 1.6rem; font-weight: 600;">3.
+                    Operação Inicial (Investimento e Custo)</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem; line-height: 1.5;">Este
+                    investimento permite iniciar uma operação de fabricação e instalação de caixas de alumínio para
+                    condensadoras de ar-condicionado com uma equipe de duas pessoas.</p>
+
+                <div
+                    style="background: rgba(255,255,255,0.03); border-radius: 8px; overflow: hidden; margin-bottom: 2rem; overflow-x: auto;">
+                    <table
+                        style="width: 100%; border-collapse: collapse; text-align: left; color: var(--text-secondary); font-size: 0.95rem; min-width: 600px;">
+                        <thead>
+                            <tr
+                                style="background: rgba(255,255,255,0.05); color: var(--text-primary); border-bottom: 1px solid rgba(255,255,255,0.1);">
+                                <th style="padding: 1rem;">Item</th>
+                                <th style="padding: 1rem; text-align: right;">Valor Unit. (R$)</th>
+                                <th style="padding: 1rem; text-align: center;">Qtd.</th>
+                                <th style="padding: 1rem; text-align: right;">Total (R$)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Serra meia esquadria Bosch GCM 254 D</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">2.900</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">1</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">2.900</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Furadeira de Impacto Bosch</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">426</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">2</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">852</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Parafusadeira Bosch GSR 120-LI</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">448</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">2</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">896</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Máquina de Rebite sem fio</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">460</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">2</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">920</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Esmerilhadeira Bosch GWS700</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">360</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">1</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">360</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Caixa de Ferramentas 110 peças</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">460</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">1</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">460</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Tesoura para corte de perfil/chapa</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">50</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">2</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">100</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Kit 6 Trenas Vonder</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">76</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">1</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">76</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Trena Digital Laser 40m</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">160</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">1</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">160</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                                <td style="padding: 0.8rem 1rem;">Jogo de Chave Boca e Estrela</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">70</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">2</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">140</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 0.8rem 1rem;">Bancada de trabalho</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">A definir</td>
+                                <td style="padding: 0.8rem 1rem; text-align: center;">1</td>
+                                <td style="padding: 0.8rem 1rem; text-align: right;">-</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr style="background: rgba(0, 230, 255, 0.05); border-top: 2px solid var(--primary);">
+                                <td colspan="3" style="padding: 1rem; font-weight: 600; color: var(--text-primary);">
+                                    Total Corrigido <span style="font-size: 0.85em; font-weight: normal;">(sem bancada
+                                        de trabalho)</span></td>
+                                <td
+                                    style="padding: 1rem; text-align: right; font-weight: 700; color: var(--primary); font-size: 1.2rem;">
+                                    R$ 6.864,00</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <div style="display: flex; flex-wrap: wrap; gap: 2rem;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <h4
+                            style="color: var(--text-primary); margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                            Resumo da Proposta Operacional</h4>
+                        <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
+                            Com um Investimento Inicial em Ferramentas de apenas <strong
+                                style="color: var(--primary);">R$ 6.864,00</strong>, é possível montar a linha de
+                            produção ideal e estruturar o negócio de forma extremamente profissional.
+                        </p>
+                    </div>
+                    <div style="flex: 1; min-width: 300px;">
+                        <h4
+                            style="color: var(--text-primary); margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 0.5rem;">
+                            Capacidade dos Equipamentos</h4>
+                        <ul style="color: var(--text-secondary); line-height: 1.6; margin: 0; padding-left: 1.2rem;">
+                            <li>Corte de perfis de alumínio;</li>
+                            <li>Furação e montagem das estruturas;</li>
+                            <li>Rebitagem profissional (sem fio);</li>
+                            <li>Acabamentos e ajustes;</li>
+                            <li>Medições precisas (fabricação e instalação);</li>
+                            <li>Manutenção básica dos equipamentos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Modelos de Caixa) -->
+    <section id="portfolio" class="portfolio-section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Linhas Disponíveis</span>
+                <h2>Modelos e Padrões de Acabamento em <span class="text-gradient">Alumínio</span></h2>
+                <div class="portfolio-tabs">
+                    <button class="tab-btn active" data-filter="all">Todos</button>
+                    <button class="tab-btn" data-filter="branco">Branco</button>
+                    <button class="tab-btn" data-filter="preto">Preto</button>
+                </div>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid">
+                <!-- Modelo 1 -->
+                <div class="portfolio-item" data-category="branco">
+                    <div class="portfolio-image-wrapper">
+                        <img src="assets/box_white.png" alt="Caixa Alumínio Branco Fosco" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-specs">
+                                <span><i data-lucide="layers-3"></i> Alumínio</span>
+                                <span><i data-lucide="shield"></i> Inox 304</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="project-tag">Alumínio Branco</span>
+                        <h3>Linha Clean White</h3>
+                        <p>Alumínio com pintura eletrostática branca fosca. Ideal para fachadas claras e projetos
+                            minimalistas de alto padrão. Kit fixação em aço 304.</p>
+                    </div>
+                </div>
+
+                <!-- Modelo 2 (Louvre White) -->
+                <div class="portfolio-item" data-category="branco">
+                    <div class="portfolio-image-wrapper">
+                        <img src="assets/louvre_white.png" alt="Caixa Alumínio Aletado Branco" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-specs">
+                                <span><i data-lucide="layers-3"></i> Alumínio</span>
+                                <span><i data-lucide="shield"></i> Inox 304</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="project-tag">Alumínio Branco</span>
+                        <h3>Linha Louvre White</h3>
+                        <p>Alumínio com pintura eletrostática branca e design aletado. Proporciona excelente ventilação e estética sofisticada para fachadas residenciais.</p>
+                    </div>
+                </div>
+
+                <!-- Modelo 4 -->
+                <div class="portfolio-item" data-category="preto">
+                    <div class="portfolio-image-wrapper">
+                        <img src="assets/urban_slate.png" alt="Caixa Alumínio Grafite" class="portfolio-img">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-specs">
+                                <span><i data-lucide="layers-3"></i> Alumínio</span>
+                                <span><i data-lucide="shield"></i> Inox 304</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="project-tag">Alumínio Grafite</span>
+                        <h3>Linha Urban Slate</h3>
+                        <p>Alumínio grafite escuro — elegante opção intermediária entre o preto e o natural. Combina com
+                            fachadas modernas e industriais de alto padrão.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section reveal">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Feedback do Mercado</span>
+                <h2>Avaliações de Escritórios de Engenharia e Arquitetura</h2>
+            </div>
+
+            <div class="testimonials-slider">
+                <div class="testimonial-card active" id="test-1">
+                    <div class="quote-icon"><i data-lucide="quote"></i></div>
+                    <p class="testimonial-text">"Especificamos as caixas da ArFort no projeto de um condomínio vertical
+                        em Ponta Negra. A caixa em alumínio com fixação em inox 304 trouxe uniformidade visual para a
+                        fachada do prédio, valorizando o empreendimento e agradando os investidores."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i data-lucide="user"></i></div>
+                        <div>
+                            <h4>Rodrigo Medeiros</h4>
+                            <span>Arquiteto & Sócio - Natal / RN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" id="test-2">
+                    <div class="quote-icon"><i data-lucide="quote"></i></div>
+                    <p class="testimonial-text">"A ArFort resolveu o problema estético da nossa varanda integrada. A
+                        caixa em alumínio sob medida com kit em aço inox ficou impecável e facilitou muito a aprovação
+                        final do cliente — qualidade de material incomparável."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i data-lucide="user"></i></div>
+                        <div>
+                            <h4>Mariana Sales</h4>
+                            <span>Designer de Interiores - Parnamirim / RN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" id="test-3">
+                    <div class="quote-icon"><i data-lucide="quote"></i></div>
+                    <p class="testimonial-text">"Instalamos as caixas da ArFort em todo o condomínio. A resistência do
+                        alumínio à maresia do litoral e a qualidade do aço inox 304 nos deram a segurança de que o
+                        produto vai durar anos sem manutenção. Excelente custo-benefício para o empreendimento."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i data-lucide="user"></i></div>
+                        <div>
+                            <h4>Carlos Henrique</h4>
+                            <span>Engenheiro Civil - Construtora - Natal / RN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-controls">
+                    <button class="slider-btn" id="prev-test" aria-label="Depoimento anterior"><i
+                            data-lucide="chevron-left"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot-indicator active" data-index="0"></span>
+                        <span class="dot-indicator" data-index="1"></span>
+                        <span class="dot-indicator" data-index="2"></span>
+                    </div>
+                    <button class="slider-btn" id="next-test" aria-label="Próximo depoimento"><i
+                            data-lucide="chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Mercado e Aplicação Section -->
+    <section id="mercado" class="portfolio-section reveal" style="padding-top: 4rem; padding-bottom: 4rem;">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-badge">Público-Alvo e Posicionamento</span>
+                <h2>Aplicação e <span class="text-gradient">Mercado do Produto</span></h2>
+                <p>Soluções voltadas à proteção técnica e ao acabamento estético de instalações externas de
+                    climatização. Ampla aplicação em empreendimentos residenciais, comerciais e institucionais para
+                    padronização de fachadas.</p>
+            </div>
+
+            <div class="grid-2" style="gap: 2rem;">
+                <!-- Condomínios -->
+                <div class="glass-panel" style="padding: 2rem; border-top: 4px solid var(--primary);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: rgba(0, 230, 255, 0.1); display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                            <i data-lucide="building-2"></i>
+                        </div>
+                        <h3 style="color: var(--text-primary); font-size: 1.3rem;">Condomínios Residenciais</h3>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Principal mercado
+                        consumidor. Aquisição por síndicos e administradoras focando na <strong>padronização
+                            estética</strong> da fachada, organização visual, proteção contra intempéries e atendimento
+                        a regras internas.</p>
+                </div>
+
+                <!-- Construtoras -->
+                <div class="glass-panel" style="padding: 2rem; border-top: 4px solid var(--accent);">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: rgba(0, 230, 255, 0.1); display: flex; align-items: center; justify-content: center; color: var(--accent);">
+                            <i data-lucide="hard-hat"></i>
+                        </div>
+                        <h3 style="color: var(--text-primary); font-size: 1.3rem;">Construtoras e Incorporadoras</h3>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Segmento de alto
+                        potencial. Aquisição por engenharia e compras visando a <strong>valorização do imóvel</strong>,
+                        integração ao projeto arquitetônico e entrega do empreendimento com padrão estético (em larga
+                        escala).</p>
+                </div>
+
+                <!-- Comerciais -->
+                <div class="glass-panel" style="padding: 2rem; border-top: 4px solid #b8a07e;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: rgba(184, 160, 126, 0.1); display: flex; align-items: center; justify-content: center; color: #b8a07e;">
+                            <i data-lucide="store"></i>
+                        </div>
+                        <h3 style="color: var(--text-primary); font-size: 1.3rem;">Comercial e Institucional</h3>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Hotéis, clínicas,
+                        escritórios e shopping centers. O objetivo é melhorar a estética da fachada, <strong>proteger
+                            equipamentos expostos</strong> e adequar o padrão visual do empreendimento.</p>
+                </div>
+
+                <!-- Licitações -->
+                <div class="glass-panel" style="padding: 2rem; border-top: 4px solid #8c8c8c;">
+                    <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
+                        <div
+                            style="width: 50px; height: 50px; border-radius: 50%; background: rgba(255, 255, 255, 0.1); display: flex; align-items: center; justify-content: center; color: #fff;">
+                            <i data-lucide="landmark"></i>
+                        </div>
+                        <h3 style="color: var(--text-primary); font-size: 1.3rem;">Licitações Públicas</h3>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.5;">Obras públicas como
+                        escolas, hospitais e prédios administrativos. O fornecimento ocorre mediante <strong>processos
+                            licitatórios</strong> com exigências técnicas e documentais específicas.</p>
+                </div>
+            </div>
+
+            <div
+                style="margin-top: 3rem; background: linear-gradient(135deg, rgba(0,0,0,0.4) 0%, rgba(0, 230, 255, 0.05) 100%); padding: 2.5rem; border-radius: 12px; border: 1px solid var(--border-glass); border-left: 4px solid var(--primary);">
+                <h4
+                    style="color: var(--primary); margin-bottom: 1.5rem; font-size: 1.4rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem;">
+                    <i data-lucide="target" style="color: var(--primary); width: 24px; height: 24px;"></i>
+                    Posicionamento do Projeto (Business Model)
+                </h4>
+
+                <p style="color: var(--text-secondary); margin-bottom: 1.2rem; line-height: 1.6;">
+                    Este projeto está inserido em um mercado de alto valor agregado <strong
+                        style="color: var(--text-primary);">(High Ticket)</strong>, atendendo condomínios residenciais,
+                    edifícios comerciais e empreendimentos que buscam soluções modernas para acomodação de condensadoras
+                    de ar-condicionado.
+                </p>
+                <p style="color: var(--text-secondary); margin-bottom: 1.2rem; line-height: 1.6;">
+                    A instalação de caixas de alumínio personalizadas agrega valor estético ao imóvel, melhora a
+                    organização da fachada e atende às rigorosas exigências de muitos condomínios e construtoras.
+                </p>
+                <p style="color: var(--text-secondary); margin-bottom: 1.2rem; line-height: 1.6;">
+                    Com um investimento inicial de aproximadamente <strong style="color: var(--text-primary);">R$
+                        6.864,00 em equipamentos</strong>, a operação estará escalável para gerar <strong>vendas
+                        iniciais a partir de R$ 40.000,00</strong>, podendo alcançar fechamentos massivos de grandes
+                    edifícios em projetos que chegam à marca de <strong style="color: #fff; font-size: 1.1em;">R$
+                        1.000.000,00 (1 Milhão de Reais)</strong>.
+                </p>
+                <p style="color: var(--text-secondary); margin-bottom: 1.2rem; line-height: 1.6;">
+                    Trata-se de um <strong style="color: #fff;">modelo de negócio de alta margem</strong>, onde o
+                    cliente não adquire apenas um produto, mas uma solução completa envolvendo fabricação,
+                    personalização, instalação e valorização do seu próprio patrimônio.
+                </p>
+                <p
+                    style="color: var(--text-primary); font-weight: 600; margin: 0; line-height: 1.6; padding-top: 1rem; border-top: 1px dashed rgba(255,255,255,0.1);">
+                    O objetivo da ArFort é posicionar-se como a referência máxima em soluções premium para proteção e
+                    estética de condensadoras, atuando num segmento com elevado potencial de crescimento e faturamento
+                    no litoral e região.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Customizer (Especificador) -->
+    <section id="configurador" class="simulator-section reveal">
+        <div class="simulator-glow-1"></div>
+        <div class="simulator-glow-2"></div>
+        <div class="container">
+            <div class="grid-2 align-center">
+                <div class="simulator-intro">
+                    <div class="section-logo-wrapper" style="margin-bottom: 2.5rem; text-align: left;">
+                        <img src="assets/logo_true_transparent.png" alt="ArFort Logo" class="logo-img-section"
+                            style="width: 100%; max-width: 300px; height: auto; display: block; margin-bottom: 2rem;">
+                        <div style="margin-bottom: 1.5rem; padding-left: 1rem; border-left: 3px solid var(--primary);">
+                            <h3
+                                style="color: var(--text-primary); font-size: 1.3rem; margin-bottom: 0.5rem; font-weight: 600;">
+                                O significado de ArFort</h3>
+                            <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.5; margin: 0;">
+                                <strong style="color: var(--primary);">Ar:</strong> Ventilação ideal, frescor e
+                                leveza.<br>
+                                <strong style="color: var(--primary);">Fort:</strong> Fortaleza, proteção e altíssima
+                                durabilidade.
+                            </p>
+                        </div>
+                        <p
+                            style="color: var(--text-secondary); font-size: 1.1rem; max-width: 90%; line-height: 1.6; font-weight: 300; margin: 0;">
+                            Tecnologia e design de alto padrão em estruturas 100% alumínio para proteção térmica e
+                            valorização arquitetônica de fachadas.
+                        </p>
+                    </div>
+                    <span class="section-badge">Especificador Técnico</span>
+                    <h2>Simule as especificações para o seu projeto</h2>
+                    <p>Defina a capacidade da condensadora e selecione o acabamento para gerar o memorial técnico
+                        sugerido da sua caixa em alumínio ArFort.</p>
+
+                    <ul class="simulator-tips">
+                        <li>
+                            <i data-lucide="check-square"></i>
+                            <span>Corpo fabricado integralmente em alumínio de alta resistência.</span>
+                        </li>
+                        <li>
+                            <i data-lucide="check-square"></i>
+                            <span>Kit de fixação completo em aço inoxidável 304 incluso.</span>
+                        </li>
+                        <li>
+                            <i data-lucide="check-square"></i>
+                            <span>Desenhos técnicos sob medida disponíveis para DWG/BIM.</span>
+                        </li>
+                        <li>
+                            <i data-lucide="check-square"></i>
+                            <span>Fácil encaixe para remoção e vistorias rápidas.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="simulator-card glass-panel">
+                    <div class="simulator-header">
+                        <h3>Simulador de Memorial Técnica</h3>
+                        <p>Configure as variáveis para o projeto</p>
+                    </div>
+
+                    <div class="simulator-body">
+                        <!-- Input: Capacity / Size -->
+                        <div class="input-group-custom">
+                            <label>Capacidade do Equipamento</label>
+                            <div class="radio-cards column-layout">
+                                <label class="radio-card-row active" data-capacity="9000">
+                                    <input type="radio" name="capacity" value="9000" checked class="hidden-radio">
+                                    <div class="row-info">
+                                        <span class="cap-title">7.500 a 9.000 BTU/h (Tamanho P)</span>
+                                        <span class="cap-desc">Ideal para dormitórios - aprox. 85x60x35cm</span>
+                                    </div>
+                                    <i data-lucide="check-circle" class="check-icon"></i>
+                                </label>
+                                <label class="radio-card-row" data-capacity="12000">
+                                    <input type="radio" name="capacity" value="12000" class="hidden-radio">
+                                    <div class="row-info">
+                                        <span class="cap-title">12.000 BTU/h (Tamanho M)</span>
+                                        <span class="cap-desc">Ideal para salas compactas - aprox. 90x65x40cm</span>
+                                    </div>
+                                    <i data-lucide="circle" class="check-icon"></i>
+                                </label>
+                                <label class="radio-card-row" data-capacity="18000">
+                                    <input type="radio" name="capacity" value="18000" class="hidden-radio">
+                                    <div class="row-info">
+                                        <span class="cap-title">18.000 a 24.000 BTU/h (Tamanho G)</span>
+                                        <span class="cap-desc">Salas grandes e corporativos - aprox. 100x80x45cm</span>
+                                    </div>
+                                    <i data-lucide="circle" class="check-icon"></i>
+                                </label>
+                                <label class="radio-card-row" data-capacity="custom">
+                                    <input type="radio" name="capacity" value="custom" class="hidden-radio">
+                                    <div class="row-info">
+                                        <span class="cap-title">Sob Medida / Projetos VRF</span>
+                                        <span class="cap-desc">Necessita envio de DWG ou ficha do aparelho</span>
+                                    </div>
+                                    <i data-lucide="circle" class="check-icon"></i>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Input: Finish -->
+                        <div class="input-group-custom">
+                            <label>Acabamento do Alumínio</label>
+                            <select id="select-material" class="custom-select-element">
+                                <option value="natural" selected>Alumínio Natural Anodizado (Premium)</option>
+                                <option value="pintado">Alumínio com Pintura Eletrostática em Pó</option>
+                                <option value="escovado">Alumínio Escovado (Estética Industrial)</option>
+                            </select>
+                        </div>
+
+                        <!-- Input: Color -->
+                        <div class="input-group-custom">
+                            <label>Cor do Acabamento</label>
+                            <div class="radio-cards">
+                                <label class="radio-card active" data-color="white">
+                                    <input type="radio" name="color" value="white" checked class="hidden-radio">
+                                    <span class="color-dot color-white"></span>
+                                    <span>Branco Soft</span>
+                                </label>
+                                <label class="radio-card" data-color="black">
+                                    <input type="radio" name="color" value="black" class="hidden-radio">
+                                    <span class="color-dot color-black"></span>
+                                    <span>Preto Fosco</span>
+                                </label>
+                                <label class="radio-card" data-color="champagne">
+                                    <input type="radio" name="color" value="champagne" class="hidden-radio">
+                                    <span class="color-dot color-champagne"></span>
+                                    <span>Champagne</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Configuration Summary -->
+                        <div class="simulator-results">
+                            <div class="result-box">
+                                <span class="result-label">Memorial Sugerida</span>
+                                <div class="result-btu" id="result-config-name">Caixa ACM Branca P</div>
+                            </div>
+                            <div class="result-details">
+                                <div class="detail-item">
+                                    <span class="detail-label">Medidas Recomendadas:</span>
+                                    <span class="detail-val" id="result-dimensions">85 x 60 x 35 cm</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Permeabilidade de Ar:</span>
+                                    <span class="detail-val text-primary" id="result-airflow">100% Otimizada</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-label">Aplicação no Projeto:</span>
+                                    <span class="detail-val" id="result-indica">Paredes externas e Varandas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary btn-full" id="btn-use-simulation">
+                            Anexar Configuração à Proposta
+                            <i data-lucide="chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Proposal Section -->
+    <section id="contato" class="contact-section reveal">
+        <div class="contact-bg-glow"></div>
+        <div class="container">
+            <div class="grid-2">
+                <div class="contact-info">
+                    <span class="section-badge">Atendimento B2B</span>
+                    <h2>Abertura de Canal Comercial e Parcerias</h2>
+                    <p>Entre em contato para solicitar uma apresentação técnica detalhada, amostras físicas das caixas
+                        em alumínio ou negociar fornecimento em lotes para novos edifícios.</p>
+
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon"><i data-lucide="briefcase"></i></div>
+                            <div>
+                                <span>Contato Comercial Potiguar</span>
+                                <a href="https://wa.me/5584999999999" target="_blank" rel="noopener">(84) 99999-9999</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <span>E-mail Corporativo</span>
+                                <a href="mailto:contato@arfort.com.br">contato@arfort.com.br</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <span>Região de Atendimento</span>
+                                <p>Natal, Parnamirim e Litoral Potiguar - Rio Grande do Norte</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card glass-panel" id="contact-form-panel">
+                    <h3>Solicitar Apresentação Comercial</h3>
+                    <form id="proposal-form" class="proposal-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-name">Nome do Contato ou Empresa *</label>
+                                <input type="text" id="form-name" required
+                                    placeholder="Ex: Nome da construtora ou arquiteto">
+                            </div>
+                        </div>
+                        <div class="form-row grid-2-small">
+                            <div class="form-group">
+                                <label for="form-email">E-mail Corporativo *</label>
+                                <input type="email" id="form-email" required placeholder="seu@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-phone">WhatsApp para Contato *</label>
+                                <input type="tel" id="form-phone" required placeholder="(84) 99999-9999">
+                            </div>
+                        </div>
+                        <div class="form-row grid-2-small">
+                            <div class="form-group">
+                                <label for="form-city">Cidade / RN *</label>
+                                <input type="text" id="form-city" required placeholder="Ex: Natal, Parnamirim">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-segment">Perfil Comercial *</label>
+                                <select id="form-segment">
+                                    <option value="arquiteto">Arquiteto / Designer</option>
+                                    <option value="construtora">Construtora / Engenharia</option>
+                                    <option value="condominio">Síndico / Condomínio</option>
+                                    <option value="residencial">Cliente Residencial Alto Padrão</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="form-message">Finalidade do Contato</label>
+                                <textarea id="form-message" rows="4"
+                                    placeholder="Descreva se precisa de fornecimento em lote para obra, especificação no memorial descritivo ou apresentação técnica..."></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Solicitar Apresentação Técnica
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+
+                    <div class="form-success-message hidden" id="form-success-container">
+                        <div class="success-icon"><i data-lucide="badge-check"></i></div>
+                        <h4>Proposta Solicitada!</h4>
+                        <p>Obrigado! Registramos as especificações para o modelo <strong id="success-btu">--</strong>.
+                            Nosso gestor comercial potiguar entrará em contato em breve para agendar uma reunião ou
+                            enviar as amostras físicas.</p>
+                        <button class="btn btn-secondary btn-sm" id="btn-reset-form">Nova Simulação</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo">
+                        <img src="assets/logo_true_transparent.png" alt="ArFort Logo" class="logo-img">
+                    </a>
+                    <p>Unindo design de alto padrão e ventilação adequada para proteger seu aparelho e valorizar seu
+                        projeto.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <a href="#home">Apresentação</a>
+                    <a href="#beneficios">Especificações</a>
+                    <a href="#proposta">A Proposta</a>
+                    <a href="#configurador">Configurador</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Material & Técnica</h4>
+                    <a href="#proposta">Alumínio Alta Resistência</a>
+                    <a href="#proposta">Inox 304 — Kit Fixação</a>
+                    <a href="#configurador">Especificador Técnico</a>
+                    <a href="#portfolio">Modelos Disponíveis</a>
+                </div>
+                <div class="footer-info">
+                    <h4>Canal Corporativo Potiguar</h4>
+                    <p>Segunda a Sexta: 08:00 às 18:00</p>
+                    <p>Natal - Parnamirim - Litoral do RN</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <p>&copy; 2026 ArFort Caixas de Proteção. Todos os direitos reservados. CNPJ: 00.000.000/0001-00</p>
+                <div style="display: flex; align-items: center; gap: 0.8rem;">
+                    <span style="font-size: 0.85rem; color: var(--text-muted);">Desenvolvido por</span>
+                    <img src="assets/ag_command.png" alt="AG Command" style="height: 35px; object-fit: contain; opacity: 0.8;">
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/5584999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20as%20caixas%20de%20proteção%20em%20alumínio%20ArFort."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Falar pelo WhatsApp">
+        <i data-lucide="message-circle" class="whatsapp-icon"></i>
+        <span class="whatsapp-tooltip">Contato Comercial</span>
+    </a>
+
+    <!-- Custom JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>
